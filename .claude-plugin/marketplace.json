@@ -1,0 +1,43 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "heyfinal-plugins",
+  "description": "heyfinal's Claude Code plugin marketplace — multi-session ergonomics (callsign), session archive + recall (chronicle), and other tools built for AI coding agents.",
+  "owner": {
+    "name": "heyfinal",
+    "url": "https://github.com/heyfinal"
+  },
+  "plugins": [
+    {
+      "name": "callsign",
+      "description": "Unique per-session agent names + iMessage routing for Claude Code and Hermes. Every session picks its own callsign at start so you can address specific parallel sessions by name from your phone.",
+      "author": {
+        "name": "heyfinal"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heyfinal/callsign.git",
+        "ref": "v0.2.1",
+        "sha": "800f6e71542db3a369f7210aa7d930f275d06e49"
+      },
+      "homepage": "https://github.com/heyfinal/callsign",
+      "keywords": ["session", "naming", "imessage", "multi-agent", "callsign"]
+    },
+    {
+      "name": "chronicle",
+      "description": "Cold-storage warehouse + searchable recall for Claude Code session transcripts. Sweeps old ~/.claude/projects/*.jsonl into an SMB/SSD vault, indexes via SQLite FTS5, and lets you search and rehydrate any past session for /resume. First-class AI-agent tool with MCP server.",
+      "author": {
+        "name": "heyfinal"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heyfinal/chronicle.git",
+        "ref": "v0.2.0",
+        "sha": "c9dd16acb82b0275184e1705e9c09417946a3aa0"
+      },
+      "homepage": "https://github.com/heyfinal/chronicle",
+      "keywords": ["session", "archive", "recall", "memory", "transcript", "sqlite", "fts5", "mcp"]
+    }
+  ]
+}
